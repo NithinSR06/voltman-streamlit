@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+pandas
+gtts
+pydub
+SpeechRecognition
+pillow
+graphviz
